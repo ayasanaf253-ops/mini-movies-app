@@ -1,0 +1,113 @@
+/* Main App */
+#root {
+    min-height: 100vh;
+}
+
+/* Navbar */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    margin: 0;
+    color: #f59e0b;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+/* Page Titles */
+h1 {
+    color: #f59e0b;
+}
+
+/* Search Form */
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    outline: none;
+    background: #374151;
+    color: white;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px #f59e0b;
+}
+
+button {
+    color: #111827;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #d97706;
+}
+
+/* Movie Cards */
+.movie-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Movie Details */
+.details {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.details img {
+    max-width: 100%;
+}
+
+/* Error Messages */
+.error {
+    color: #ef4444;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav div {
+        gap: 15px;
+    }
+
+    input {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .movies-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .movie-card img {
+        height: 220px;
+    }
+}
