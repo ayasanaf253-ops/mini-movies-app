@@ -1,16 +1,19 @@
-# React + Vite
+# 🎬 Mini Movies
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small movie search app built with React, React Router and the OMDb API
+(ISTA Ouarzazate, 2026).
 
-Currently, two official plugins are available:
+🔗 Live demo: https://your-app.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Search movies by title
+- Trending movies on the home page
+- Movie details: plot, actors, genre, IMDb rating
+- About page and navigation bar
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+1. git clone https://github.com/USERNAME/mini-movies-app.git
+2. cd mini-movies-app
+3. npm install
+4. Create a .env file with: VITE_OMDB_KEY=your_api_key
+5. npm run dev

@@ -1,4 +1,4 @@
-const API_KEY = import.meta.env.VITE_OMDB_API_KEY;
+const API_KEY = import.meta.env.VITE_OMDB_KEY;
 const BASE_URL = "https://www.omdbapi.com/";
 
 export const searchMovies = async (query) => {
@@ -10,11 +10,7 @@ export const searchMovies = async (query) => {
         throw new Error("API request failed");
     }
 
-    const data = await response.json();
-
-    console.log("Search Movies:", data);
-
-    return data;
+    return response.json();
 };
 
 export const getMovieDetails = async (id) => {
@@ -26,9 +22,5 @@ export const getMovieDetails = async (id) => {
         throw new Error("API request failed");
     }
 
-    const data = await response.json();
-
-    console.log("Movie Details:", data);
-
-    return data;
+    return response.json();
 };

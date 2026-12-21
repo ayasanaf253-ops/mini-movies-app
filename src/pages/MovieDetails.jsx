@@ -20,7 +20,6 @@ function MovieDetails() {
                     setMovie(null);
                     setError(data.Error);
                 }
-
             } catch (err) {
                 setError("Unable to load movie details.");
                 console.error(err);
@@ -31,11 +30,11 @@ function MovieDetails() {
     }, [id]);
 
     if (error) {
-        return <p>{error}</p>;
+        return <p className="error">{error}</p>;
     }
 
     if (!movie) {
-        return <p>Loading...</p>;
+        return <p className="error" style={{ color: "white" }}>Loading...</p>;
     }
 
     return (
