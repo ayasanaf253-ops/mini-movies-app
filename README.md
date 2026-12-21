@@ -3,7 +3,7 @@
 A small movie search app built with React, React Router and the OMDb API
 (ISTA Ouarzazate, 2026).
 
-🔗 Live demo: https://your-app.vercel.app
+🔗 Live demo: https://mini-movies-app-two.vercel.app
 
 ## Features
 - Search movies by title
